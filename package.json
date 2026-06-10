@@ -3,59 +3,9 @@
   "version": "1.0.0",
   "description": "Pi Agent Desktop - Web UI for the pi coding agent",
   "main": "main.js",
-  "author": "Tang-hz",
-  "license": "MIT",
-  "homepage": "https://github.com/Tang-hz/pi-hehe",
   "scripts": {
-    "start": "electron .",
-    "dev": "electron . --dev",
-    "build": "electron-builder --win --x64 --publish never",
-    "build:dir": "electron-builder --win --x64 --dir --publish never",
-    "postinstall": "electron-builder install-app-deps"
+    "start": "electron ."
   },
-  "build": {
-    "appId": "com.agegr.pi-hehe",
-    "productName": "pi hehe",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "main.js",
-      "preload.js",
-      "icon.png",
-      "icon.ico",
-      "node_modules/**/*"
-    ],
-    "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": ["x64"]
-        },
-        {
-          "target": "portable",
-          "arch": ["x64"]
-        }
-      ],
-      "icon": "icon.ico"
-    },
-    "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true,
-      "createStartMenuShortcut": true,
-      "shortcutName": "pi hehe"
-    },
-    "portable": {
-      "artifactName": "pi-hehe-${version}-portable.exe"
-    },
-    "artifactName": "pi-hehe-${version}-${os}-${arch}.${ext}"
-  },
-  "dependencies": {
-    "@agegr/pi-web": "^0.6.15"
-  },
-  "devDependencies": {
-    "electron": "^35.0.0",
-    "electron-builder": "^26.0.0"
-  }
+  "author": "agegr",
+  "license": "MIT"
 }
