@@ -146,7 +146,6 @@ Electron 启动
 | [pi-web](https://github.com/agegr/pi-web) | [Alex Yang (@agegr)](https://github.com/agegr) | Web UI 界面，提供完整的会话管理和交互体验 |
 | [pi coding agent](https://github.com/badlogic/pi-mono) | [Mario Zechner (@badlogic)](https://github.com/badlogic) | 核心 Agent 引擎，提供代码理解和生成能力 |
 
-特别感谢 [Alex Yang](https://github.com/agegr) 开发的 pi-web，没有这个项目就不会有 pi hehe 桌面端。
 
 ---
 
