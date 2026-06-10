@@ -150,7 +150,7 @@ Electron 启动
 | [@slibean](https://github.com/slibean) | 2 次提交 |
 | [@lc-git](https://github.com/lc-git) | 1 次提交 |
 
-特别感谢 [Alex Yang](https://github.com/agegr) 和所有 pi-web 贡献者，没有他们的工作就不会有 pi hehe 桌面端。
+
 
 ---
 
